@@ -1,0 +1,11 @@
+ticket,category,priority
+Internet not working,Technical,High
+Payment failed,Billing,High
+Unable to login,Account,Medium
+Need password reset,Account,Low
+Refund not received,Billing,High
+Website showing error,Technical,High
+Account locked,Account,Medium
+Billing issue in payment,Billing,Medium
+App crashing frequently,Technical,High
+Need help updating profile,Account,Low
